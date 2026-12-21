@@ -1,0 +1,84 @@
+# IDE & editor files
+*.iml
+.idea/
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.vscode/
+.antigravity/
+
+# Gradle & build outputs
+.gradle/
+.kotlin/
+build/
+/build/
+app/build/
+captures/
+/captures
+.externalNativeBuild/
+.cxx/
+temp/
+tmp/
+
+# Local environment & secrets
+local.properties
+/local.properties
+.env
+.env.*
+!.env.example
+google-services.json
+credentials.json
+client_secret*.json
+
+# Keystores & signing credentials
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+debug.keystore
+my-upload-key.jks
+keystore.properties
+keystore.*.properties
+signing.properties
+pepk.jar
+*.encrypted
+*.cer
+*.crt
+app_signing_cert_sha256.txt
+upload_cert_sha256.txt
+
+# Workspace metadata & obsolete root copies (kept locally for review)
+/metadata.json
+/DashboardScreen.kt
+/DashboardStatusProjection.kt
+/DashboardStatusProjectionTest.kt
+/KeepwiseV14ReleaseTest.kt
+
+# Built binaries & release artifacts
+*.apk
+*.aab
+*.apks
+release_dist/
+
+# Backups, databases, & logs
+*.hvbackup
+*.kwinv
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Historical local backup directories
+app_source_backup_*/
+release_artifacts_*/
